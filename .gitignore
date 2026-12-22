@@ -1,0 +1,27 @@
+# Environment variables & secrets (NEVER commit these)
+.env
+.env.*
+!.env.example
+backend/.env
+ai-service/.env
+frontend/.env
+
+# Node dependencies & builds
+node_modules/
+frontend/dist/
+backend/node_modules/
+frontend/node_modules/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
